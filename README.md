@@ -1,9 +1,9 @@
 ## 👋Hi! I'm Alex
 
-📚I am a Masters in Computer Science student at Northeastern Illinois university.
-🧪Graduated with a bachelors in biology in 2023
-✅I'm currently working as a Quality Assistant Supervisor at Guardsman Global.
-💻Experience in data analysis and JAVA programming.
+📚I am a Masters in Computer Science student at Northeastern Illinois university.<br/>
+🧪Graduated with a bachelors in biology in 2023<br/>
+✅I'm currently working as a Quality Assistant Supervisor at Guardsman Global.<br/>
+💻Experience in data analysis and JAVA programming.<br/>
 
 [![Alex-Boucas's GitHub stats](https://github-readme-stats.vercel.app/api?username=Alex-Boucas)](https://github.com/Alex-Boucas/github-readme-stats)
 <!--
