@@ -1,5 +1,11 @@
-## Hi there 👋
+## 👋Hi! I'm Alex
 
+📚I am a Masters in Computer Science student at Northeastern Illinois university.
+🧪Graduated with a bachelors in biology in 2023
+✅I'm currently working as a Quality Assistant Supervisor at Guardsman Global.
+💻Experience in data analysis and JAVA programming.
+
+[![Alex-Boucas's GitHub stats](https://github-readme-stats.vercel.app/api?username=Alex-Boucas)](https://github.com/Alex-Boucas/github-readme-stats)
 <!--
 **Alex-Boucas/Alex-Boucas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
